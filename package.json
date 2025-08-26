@@ -1,0 +1,30 @@
+{
+  "name": "linkedin-recruiter-agent",
+  "version": "1.0.0",
+  "description": "Multi-stage AI agent for automated LinkedIn recruiter outreach",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/**/*.test.js"
+  },
+  "keywords": [
+    "linkedin",
+    "recruiter",
+    "ai",
+    "automation",
+    "gemini"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "playwright": "^1.48.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
